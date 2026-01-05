@@ -1,2 +1,4 @@
 # SCUT_WEB_AUTOSIGNIN
-A simple
+Simple autologin scripts about SCUT web
+Based on POST requests
+
