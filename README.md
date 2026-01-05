@@ -1,0 +1,2 @@
+# SCUT_WEB_AUTOSIGNIN
+A simple
